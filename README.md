@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi 👋 I'm Aslı
 
-<!--
-**melikeasli/melikeasli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Industrial Engineering student with a strong interest in **Data Science and Artificial Intelligence**.  
+💻 Currently building a project-based portfolio with a primary focus on **Computer Vision**, while actively exploring other data science domains.
 
-Here are some ideas to get you started:
+### 🔍 Areas of Interest
+- Computer Vision (Image Classification, Object Detection)
+- Data Science & Machine Learning
+- Data Analysis & Visualization
+- NLP (Natural Language Processing) – learning phase
+- SQL & Data-driven decision making
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Technical Skills
+- Python, SQL  
+- Pandas, NumPy, Matplotlib, Scikit-learn  
+- Deep Learning (CNNs, Object Detection)  
+- PyTorch, OpenCV, Jupyter Notebook  
+
+### 📌 Featured Project
+- **NEU-DET Surface Defect Detection & Classification**  
+  Custom CNN-based classification and object detection on industrial surface defect images.
+
+📊 I find joy in learning by building projects with applicable datasets and regularly enhancing my knowledge in multiple areas.
+
+📫 Reach me at: **aktasmelikeasli@gmail.com**
